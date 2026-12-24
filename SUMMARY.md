@@ -3,7 +3,7 @@
 - [首页](README.md)
 - [关于我](about.md)
 - [随笔](essays.md)
-- - 信笺
+- 信笺
   - [写给你，写在2026年的末尾](letters/letter-2026.md)
 - [阅读](reading.md)
 - [诗词与创作](works.md)
