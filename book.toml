@@ -2,7 +2,7 @@
 title = "个人博客"
 authors = ["你的名字"]
 language = "zh"
-src = "src"
+src = "."
 
 [output.html]
 default-theme = "light"
