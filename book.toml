@@ -1,0 +1,12 @@
+[book]
+title = "个人博客"
+authors = ["你的名字"]
+language = "zh"
+src = "src"
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+git-repository-url = ""
+edit-url-template = ""
+additional-css = ["theme/custom.css"]
