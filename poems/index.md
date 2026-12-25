@@ -2,12 +2,14 @@
 
 一些写下来的句子，一些不愿遗忘的时刻。
 
-这里收录个人原创的诗与词。
+这里收录个人原创的诗词作品。
 
 ## 词
 
-- [夤夜潇潇听冷雨](ci/yin-ye-xiao-xiao.md)
-- [梅雨不绝如织](ci/mei-yu-bu-jue.md)
+- [浣溪沙·偶见](ci/huan-xi-sha-ou-jian.md)
+- [清平乐·微风轻抚](ci/qing-ping-le-wei-feng.md)
+- [鹧鸪天·别](ci/zhe-gu-tian-bie.md)
+- [青玉案·穿城过](ci/qing-yu-an-chuan-cheng-guo.md)
 
 ## 诗
 
