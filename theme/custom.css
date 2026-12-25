@@ -1,1 +1,24 @@
 /* Custom styles */
+
+/* Poetry collection */
+.poem-meta {
+    text-align: center;
+    color: #9a8d7b;
+    font-size: 0.85em;
+    letter-spacing: 2px;
+    margin: 12px 0 42px;
+}
+
+.poem-content {
+    text-align: center;
+    color: #51483e;
+    font-size: 1.08em;
+    line-height: 2.5;
+    letter-spacing: 2px;
+    padding: 24px 12px 40px;
+    white-space: pre-line;
+}
+
+.poem-content p {
+    margin: 0;
+}
