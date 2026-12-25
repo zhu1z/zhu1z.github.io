@@ -4,4 +4,4 @@
 
 ## 作品集
 
-- [诗词集](poems/README.md)
+- [诗词集](poems/index.md)
