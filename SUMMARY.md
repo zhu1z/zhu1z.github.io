@@ -6,7 +6,7 @@
 - [信笺](letters/README.md)
   - [写给你，写在2026年的末尾](letters/letter-2026.md)
 - [阅读](reading.md)
--- [诗词与创作](works.md)
+- [诗词与创作](works.md)
   - [诗词集](poems/index.md)
     - [浣溪沙·偶见](poems/ci/huan-xi-sha-ou-jian.md)
     - [清平乐·微风轻抚](poems/ci/qing-ping-le-wei-feng.md)
