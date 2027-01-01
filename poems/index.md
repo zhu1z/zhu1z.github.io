@@ -10,7 +10,12 @@
 - [清平乐·微风轻抚](ci/qing-ping-le-wei-feng.md)
 - [鹧鸪天·别](ci/zhe-gu-tian-bie.md)
 - [青玉案·穿城过](ci/qing-yu-an-chuan-cheng-guo.md)
+- [如梦令·梅雨](ci/ru-meng-ling-mei-yu.md)
+- [鹧鸪天·爱意随秋叶北去无处寻](ci/zhe-gu-tian-ai-yi-sui-qiu-ye-bei-qu-wu-chu-xun.md)
+- [临江仙·杏花香](ci/lin-jiang-xian-xing-hua-xiang.md)
 
 ## 诗
 
-暂未收录作品。
+- [举觞醉饮三千场](shi/ju-shang-zui-yin-san-qian-chang.md)
+- [被跳大神](shi/bei-tiao-da-shen.md)
+- [夜半无眠](shi/ye-ban-wu-mian.md)
